@@ -13,3 +13,4 @@ Cairibu coding workshop
 ###gitcreds::gitcreds_set()
 
 ### and then you paste your token
+And now we are going to open it in the console
