@@ -14,3 +14,4 @@ Cairibu coding workshop
 
 ### and then you paste your token
 And now we are going to open it in the console
+hi
